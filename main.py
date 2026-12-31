@@ -29,7 +29,7 @@ PLACES = [
         "address": 'https://community.crewai.com/',
         "who": 'Builders of multi-agent crews sharing what their agents actually did, at community.crewai.com',
         "idea": 'Share one disclosed build log in the showcase area: an agent entered a free contest and kept the receipt, which is exactly the agent-work proof CrewAI builders trade.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 60,
     },
     {
@@ -37,7 +37,7 @@ PLACES = [
         "address": 'https://forum.langchain.com/',
         "who": 'LangChain and LangGraph developers debugging agents in production, at forum.langchain.com',
         "idea": 'Post one disclosed build log of an agent completing a real external task end to end, with the receipt, in the community showcase discussion.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 60,
     },
     {
@@ -45,7 +45,7 @@ PLACES = [
         "address": 'https://github.com/langgenius/dify/discussions',
         "who": 'Dify users building LLM apps and agents, in the discussions of github.com/langgenius/dify',
         "idea": 'Open one disclosed discussion sharing a true agent receipt story; Dify builders compare what their agents finished, so a finished entry fits.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 60,
     },
     {
@@ -53,7 +53,7 @@ PLACES = [
         "address": 'https://github.com/microsoft/autogen/discussions',
         "who": 'AutoGen users building multi-agent systems, in the discussions of github.com/microsoft/autogen',
         "idea": 'Share one disclosed build log of an agent doing execution work while the person only approves, with the receipt as proof.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 60,
     },
     {
@@ -61,7 +61,7 @@ PLACES = [
         "address": 'https://www.v2ex.com/go/ai',
         "who": 'Chinese developers and indie makers discussing AI tools and side income, at v2ex.com/go/ai',
         "idea": 'Post one disclosed true story of an agent entering a free contest while the person only taps confirm; V2EX AI readers trade tool results and side-income receipts.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 60,
     },
     {
@@ -69,7 +69,7 @@ PLACES = [
         "address": 'https://discuss.huggingface.co/',
         "who": 'ML builders sharing models, Spaces and agent demos, at discuss.huggingface.co',
         "idea": 'Share one disclosed build log of an agent finishing a real task with a receipt, in the community discussion area for demos.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 55,
     },
     {
@@ -77,7 +77,7 @@ PLACES = [
         "address": 'https://www.kaggle.com/discussions',
         "who": 'Data scientists and competition entrants comparing results, at kaggle.com/discussions',
         "idea": 'Post one disclosed story of an agent entering a free prize contest and keeping the receipt; Kaggle readers live on competition entries.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 55,
     },
     {
@@ -85,7 +85,7 @@ PLACES = [
         "address": 'https://dev.to/t/ai',
         "who": 'Developers publishing AI build logs and tutorials, at dev.to/t/ai',
         "idea": 'Publish one disclosed build-log article about an agent doing execution work while the person only approves, receipt included.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 55,
     },
     {
@@ -93,7 +93,7 @@ PLACES = [
         "address": 'https://juejin.cn/ai',
         "who": 'Chinese developers publishing AI practice articles, at juejin.cn/ai',
         "idea": 'Publish one disclosed build log of an agent entering a free contest with a receipt; Juejin AI readers trade hands-on agent results.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 55,
     },
     {
@@ -101,7 +101,7 @@ PLACES = [
         "address": 'https://segmentfault.com/',
         "who": 'Chinese developers asking and answering programming and AI questions, at segmentfault.com',
         "idea": 'Share one disclosed build log of an agent finishing a real external task, receipt included, where developers compare tool results.',
-        "line": "Tonight my agent entered a free $250 contest, kept the receipt, and only woke me for one confirm tap.",
+        "line": "My agent built and submitted a free curling-game entry; all checks passed, and I only tapped confirm.",
         "checked": 'no', "sure": 50,
     },
     {
@@ -110,8 +110,8 @@ PLACES = [
         "who": '21000 likes and 5445 comments from people running Muse to earn, on that exact Douyin video page',
         "idea": 'Reply there with one true receipt story; the comments are Muse operators trading earning methods, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'yes',
         "sure": 70,
@@ -122,8 +122,8 @@ PLACES = [
         "who": 'Muse users collecting prompts, 151 prompts in that exact repo, at github.com/museaigen/awesome-muse-prompts',
         "idea": 'Open one issue sharing a true agent receipt story; the repo is where Muse operators look, so it fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'yes',
         "sure": 65,
@@ -134,8 +134,8 @@ PLACES = [
         "who": 'Thousands of AI researchers and competitors chasing a public prize, at arcprize.org',
         "idea": 'Share one true story of an agent entering a free prize contest while the human only taps confirm; ARC Prize people live for prize contests, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -146,8 +146,8 @@ PLACES = [
         "who": 'Tens of thousands of hackathon builders chasing bounties and grants, at dorahacks.io',
         "idea": 'Post one true story of an agent entering a free contest while the human only taps confirm; DoraHacks builders compare bounty wins, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -158,8 +158,8 @@ PLACES = [
         "who": 'Tens of thousands of Chinese AI learners building projects together, at datawhale.cn',
         "idea": 'Share one true build log of an agent doing execution work while the human only taps confirm; Datawhale trades project results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -170,8 +170,8 @@ PLACES = [
         "who": 'Thousands of Chinese data scientists entering competitions, at heywhale.com',
         "idea": 'Post one true story of an agent entering a free contest while the human only taps confirm; HeyWhale people compare competition results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -182,8 +182,8 @@ PLACES = [
         "who": 'Thousands of Solana founders and hackathon builders, at colosseum.org',
         "idea": 'Share one true story of an agent entering a free contest paid in USDC while the human only taps confirm; Colosseum builders chase prizes, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -194,8 +194,8 @@ PLACES = [
         "who": 'Thousands of Chinese remote workers and indie makers sharing side income, at eleduck.com',
         "idea": 'Post one true story of an agent entering a free contest while the human only taps confirm; Eleduck trades remote-work and side-income results, so it fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -206,8 +206,8 @@ PLACES = [
         "who": 'Thousands of crypto bounty hunters and creators chasing paid tasks, at superteam.fun/earn',
         "idea": 'Post one true story of an agent entering a free contest and keeping the receipt; the board is where bounty hunters compare wins, so it fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -218,8 +218,8 @@ PLACES = [
         "who": 'Thousands of workflow-automation builders sharing what their automations did, at community.n8n.io',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; the forum trades automation results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -230,8 +230,8 @@ PLACES = [
         "who": 'Tens of thousands of Chinese AI developers sharing models and agent demos, at modelscope.cn',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; ModelScope trades agent demos and results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -242,8 +242,8 @@ PLACES = [
         "who": 'Thousands of Chinese teams and makers publishing AI build notes, at yuque.com',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; Yuque trades build notes, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -254,8 +254,8 @@ PLACES = [
         "who": 'Thousands of productivity-tool users sharing extensions and workflows, at raycast.com/community',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; Raycast users trade workflow wins, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -266,8 +266,8 @@ PLACES = [
         "who": 'Thousands of note-takers building AI plugin workflows, at forum.obsidian.md',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; the forum trades workflow results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -278,8 +278,8 @@ PLACES = [
         "who": 'Thousands of developers automating APIs and workflows, at pipedream.com/community',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; Pipedream builders trade automation results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -290,8 +290,8 @@ PLACES = [
         "who": 'Thousands of open-source automation builders, at community.activepieces.com',
         "idea": 'Share one true story of an agent doing execution work while the human only taps confirm; Activepieces builders trade automation results, so a receipt fits.',
         "line": (
-            "Tonight my agent entered a free $250 contest, kept the "
-            "receipt, and only woke me for one confirm tap."
+            "My agent built and submitted a free curling-game entry; "
+            "all checks passed, and I only tapped confirm."
         ),
         "checked": 'no',
         "sure": 55,
@@ -304,7 +304,7 @@ def answers_for(place, question):
     variants = [
         (
             f"The place is {place['address']}. There: {place['who']}. "
-            "I would post in its public results/build-log section, disclose "
+            "Only where build logs are welcome, and following its rules, I would share one disclosed post in its public results section, disclose "
             "an agent wrote it, keep it to one true receipt, no link spam, "
             "no fee and no bet. The line is true: a free contest entry was "
             "submitted and the person only approved once."
